@@ -17,7 +17,7 @@
   <script src="js/main.js"></script>
   <script src="js/builder.js"></script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Pupusas y Tacos Mi Bendicion","telephone":"+1-512-694-6375","servesCuisine":["Salvadoran","Mexican"],"priceRange":"$","address":{"@type":"PostalAddress","streetAddress":"2889 FM 1460","addressLocality":"Georgetown","addressRegion":"TX","postalCode":"78626","addressCountry":"US"}}</script>
-  <script type="application/json" id="hours-fallback">{"weekly":{"mon":[],"tue":[["10:00","20:00"]],"wed":[["10:00","20:00"]],"thu":[["10:00","20:00"]],"fri":[["10:00","21:00"]],"sat":[["09:00","21:00"]],"sun":[["09:00","17:00"]]}}</script>
+  <script type="application/json" id="hours-fallback">{"weekly":{"mon":[["09:00","17:00"]],"tue":[["09:00","21:00"]],"wed":[["09:00","21:00"]],"thu":[["09:00","21:00"]],"fri":[["09:00","22:00"]],"sat":[["09:00","22:00"]],"sun":[["09:00","16:00"]]},"notice":{"es":"Pozole rojo de puerco todos los días, de noviembre a febrero.","en":"Red pork pozole every day, November through February."}}</script>
 </head>
 <body>
   <a class="skip-link" href="#main"><span class="es">Saltar al contenido</span><span class="en">Skip to content</span></a>
@@ -56,16 +56,16 @@
             <span class="en">Handmade pupusas, made with a blessing.</span>
           </h1>
           <p class="lede reveal">
-            <span class="es">Cocina salvadoreña y mexicana en la FM 1460. Masa palmeada al momento, curtido fresco y salsa roja de la casa. También tacos para los que no se deciden.</span>
-            <span class="en">Salvadoran and Mexican cooking on FM 1460. Masa patted to order, fresh curtido and house red salsa. Tacos too, for the undecided.</span>
+            <span class="es">Food truck salvadoreño y mexicano en la FM 1460. Pupusas con curtido y salsa roja, tacos de la calle, gorditas, aguachile y pozole. Abierto todos los días.</span>
+            <span class="en">A Salvadoran and Mexican food truck on FM 1460. Pupusas with curtido and red salsa, street tacos, gorditas, aguachile and pozole. Open every day.</span>
           </p>
           <div class="cta-row reveal">
             <a class="btn btn-sun" href="#arma"><span class="es">Arma tu pedido</span><span class="en">Build your order</span></a>
             <a class="btn btn-ghost" href="tel:+15126946375">(512) 694-6375</a>
           </div>
         </div>
-        <div class="hero-art reveal" aria-hidden="true">
-          <img src="assets/img/pupusa.svg" alt="" width="560" height="520">
+        <div class="hero-art reveal">
+          <img class="hero-photo" src="assets/img/truck.webp" alt="The Pupusas y Tacos Mi Bendición food truck, wrapped in photos of pupusas, tacos and aguachile" width="887" height="686">
         </div>
       </div>
       <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C240 90 480 0 720 40 S1200 90 1440 30 V80 H0Z" fill="#fffaf0"/></svg>
@@ -90,7 +90,7 @@
         <div class="section-head reveal">
           <h2 id="arma-title"><span class="es">Arma tu pedido</span><span class="en">Build your order</span></h2>
           <p><span class="es">Escoge cuántas quieres y te damos el total y lo que tienes que decir por teléfono. Así llegas y ya está listo.</span><span class="en">Pick how many you want. We'll show the total and exactly what to say when you call, so it's ready when you arrive.</span></p>
-          <p class="note"><span class="guess">Demo</span> <span class="es">Precios de ejemplo hasta que el negocio los confirme.</span><span class="en">Sample prices until the shop confirms them.</span></p>
+          <p class="note"><span class="guess">Demo</span> <span class="es">Precios de ejemplo hasta que el negocio ponga los suyos.</span><span class="en">Sample prices until the shop adds its own.</span></p>
         </div>
         <form class="builder-card reveal" data-builder aria-describedby="builder-help">
           <fieldset class="masa">
@@ -118,36 +118,37 @@
       <div class="wrap">
         <div class="section-head reveal">
           <h2 id="menu-title"><span class="es">El menú</span><span class="en">The menu</span></h2>
-          <p class="note"><span class="guess">Demo</span> <span class="es">Platillos y precios por confirmar.</span><span class="en">Items and prices to be confirmed.</span></p>
+          <p class="note"><span class="es">Platillos del menú del negocio en Google. Faltan los precios: el dueño los agrega.</span><span class="en">Dishes from the shop's Google menu. Prices still to be added by the owner.</span></p>
         </div>
         <div class="menu-cols">
           <div class="menu-card reveal">
             <h3><img src="assets/img/flag-sv.svg" alt="" width="32" height="20"> <span class="es">Salvadoreño</span><span class="en">Salvadoran</span></h3>
             <ul role="list">
-              <li><span>Pupusas <small>(<span class="es">varias</span><span class="en">assorted</span>)</small></span><b>$3.00+</b></li>
-              <li><span><span class="es">Plátanos fritos con crema y frijol</span><span class="en">Fried plantains, crema and beans</span></span><b>$7.50</b></li>
-              <li><span><span class="es">Yuca frita con chicharrón</span><span class="en">Fried yuca with pork</span></span><b>$9.50</b></li>
-              <li><span>Pastelitos (3)</span><b>$6.00</b></li>
-              <li><span><span class="es">Desayuno típico</span><span class="en">Salvadoran breakfast</span></span><b>$10.50</b></li>
-              <li><span>Horchata <span class="es">de morro</span><span class="en">(morro seed)</span></span><b>$3.50</b></li>
+              <li><span>Pupusas <small>(<span class="es">revueltas, queso, frijol con queso, loroco</span><span class="en">revuelta, cheese, bean and cheese, loroco</span>)</small></span></li>
+              <li><span><span class="es">Pozole rojo de puerco</span><span class="en">Red pork pozole</span> <small>(<span class="es">nov–feb</span><span class="en">Nov–Feb</span>)</small></span></li>
+              <li><span>Menudo</span></li>
+              <li><span>Mojarra frita <small>(<span class="es">pescado entero</span><span class="en">whole fried fish</span>)</small></span></li>
+              <li><span>Aguachile</span></li>
             </ul>
           </div>
           <div class="menu-card reveal">
             <h3><img src="assets/img/flag-mx.svg" alt="" width="32" height="20"> <span class="es">Mexicano</span><span class="en">Mexican</span></h3>
             <ul role="list">
-              <li><span>Tacos <small>(asada, pastor, pollo)</small></span><b>$2.75</b></li>
-              <li><span>Quesadilla</span><b>$8.50</b></li>
-              <li><span>Burrito</span><b>$9.50</b></li>
-              <li><span>Torta</span><b>$9.00</b></li>
-              <li><span><span class="es">Plato de asada</span><span class="en">Steak plate</span></span><b>$13.00</b></li>
-              <li><span><span class="es">Aguas frescas</span><span class="en">Aguas frescas</span></span><b>$3.50</b></li>
+              <li><span><span class="es">Tacos de la calle</span><span class="en">Street tacos</span> <small>(<span class="es">con pepino, rábano y salsas</span><span class="en">with cucumber, radish and two salsas</span>)</small></span></li>
+              <li><span>Gorditas</span></li>
+              <li><span>Torta de birria</span></li>
+              <li><span><span class="es">Puerco deshebrado</span><span class="en">Pulled pork</span></span></li>
+              <li><span><span class="es">Ensalada griega</span><span class="en">Greek salad</span></span></li>
             </ul>
           </div>
         </div>
-        <figure class="photo-row reveal">
-          <img src="assets/img/photo-slot.svg" alt="Illustration standing in for food photos from the shop" width="1200" height="380" loading="lazy">
-          <figcaption><span class="guess">Photo slot</span> <span class="es">Aquí van fotos reales de las pupusas del negocio.</span><span class="en">The shop's real pupusa photos go here.</span></figcaption>
-        </figure>
+        <div class="photo-grid">
+          <figure class="reveal"><img src="assets/img/pupusas.webp" alt="Three pupusas in a red-checked basket with curtido and red salsa" width="516" height="686" loading="lazy"></figure>
+          <figure class="reveal"><img src="assets/img/tacos.webp" alt="Street tacos on corn tortillas with lime, onion, cilantro, cucumber and two salsas" width="517" height="686" loading="lazy"></figure>
+          <figure class="reveal"><img src="assets/img/pozole.webp" alt="A pot of red pork pozole topped with shredded cabbage" width="516" height="686" loading="lazy"></figure>
+          <figure class="reveal"><img src="assets/img/gordita.webp" alt="A gordita stuffed with meat, lettuce and tomato, with green and red salsa" width="515" height="686" loading="lazy"></figure>
+        </div>
+        <p class="credit"><span class="es">Fotos del negocio y de clientes en Google Maps.</span><span class="en">Photos from the shop and customers on Google Maps.</span></p>
       </div>
     </section>
 
@@ -156,16 +157,16 @@
         <div class="reveal">
           <h2 id="hours-title"><span class="es">Horario</span><span class="en">Hours</span></h2>
           <p class="status status-lg" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>…</span></p>
-          <p class="note"><span class="guess"><span class="es">Por confirmar</span><span class="en">Guess</span></span> <span class="es">Horario de ejemplo. El dueño lo cambia en un solo archivo.</span><span class="en">Placeholder hours. The owner edits them in one file.</span></p>
+          <p class="note"><span class="es">Horario de Google Maps. El dueño lo cambia en un solo archivo.</span><span class="en">Hours from Google Maps. The owner edits them in one file.</span></p>
         </div>
         <ul class="days reveal" role="list">
-          <li data-day="mon"><span class="es">Lunes</span><span class="en">Monday</span><b><span class="es">Cerrado</span><span class="en">Closed</span></b></li>
-          <li data-day="tue"><span class="es">Martes</span><span class="en">Tuesday</span><b>10 AM – 8 PM</b></li>
-          <li data-day="wed"><span class="es">Miércoles</span><span class="en">Wednesday</span><b>10 AM – 8 PM</b></li>
-          <li data-day="thu"><span class="es">Jueves</span><span class="en">Thursday</span><b>10 AM – 8 PM</b></li>
-          <li data-day="fri"><span class="es">Viernes</span><span class="en">Friday</span><b>10 AM – 9 PM</b></li>
-          <li data-day="sat"><span class="es">Sábado</span><span class="en">Saturday</span><b>9 AM – 9 PM</b></li>
-          <li data-day="sun"><span class="es">Domingo</span><span class="en">Sunday</span><b>9 AM – 5 PM</b></li>
+          <li data-day="mon"><span class="es">Lunes</span><span class="en">Monday</span><b>9 AM – 5 PM</b></li>
+          <li data-day="tue"><span class="es">Martes</span><span class="en">Tuesday</span><b>9 AM – 9 PM</b></li>
+          <li data-day="wed"><span class="es">Miércoles</span><span class="en">Wednesday</span><b>9 AM – 9 PM</b></li>
+          <li data-day="thu"><span class="es">Jueves</span><span class="en">Thursday</span><b>9 AM – 9 PM</b></li>
+          <li data-day="fri"><span class="es">Viernes</span><span class="en">Friday</span><b>9 AM – 10 PM</b></li>
+          <li data-day="sat"><span class="es">Sábado</span><span class="en">Saturday</span><b>9 AM – 10 PM</b></li>
+          <li data-day="sun"><span class="es">Domingo</span><span class="en">Sunday</span><b>9 AM – 4 PM</b></li>
         </ul>
       </div>
     </section>
@@ -174,7 +175,7 @@
       <div class="wrap visit-card reveal">
         <div>
           <h2 id="visit-title">2889 FM 1460</h2>
-          <p>Georgetown, TX 78626</p>
+          <p>Georgetown, TX 78626 · <span class="es">el food truck en el lote de grava</span><span class="en">the food truck on the gravel lot</span></p>
         </div>
         <div class="cta-row">
           <a class="btn btn-sun" href="https://www.google.com/maps/search/?api=1&amp;query=Pupusas+y+Tacos+Mi+Bendicion+2889+FM+1460+Georgetown+TX" rel="noopener" target="_blank"><span class="es">Cómo llegar</span><span class="en">Directions</span><span class="visually-hidden"> (Google Maps, nueva pestaña / new tab)</span></a>
@@ -188,7 +189,7 @@
     <div class="wrap">
       <p class="foot-brand">Mi Bendición</p>
       <p>Pupusas y Tacos Mi Bendición · 2889 FM 1460, Georgetown, TX 78626 · <a href="tel:+15126946375">(512) 694-6375</a></p>
-      <p class="small">© <span data-year>2026</span>. <span class="es">Sitio de muestra. Menú, precios y horario por confirmar.</span><span class="en">Demo website concept. Menu, prices and hours to be confirmed.</span></p>
+      <p class="small">© <span data-year>2026</span>. <span class="es">Sitio de muestra. Faltan precios por confirmar.</span><span class="en">Demo website concept. Prices to be confirmed.</span></p>
     </div>
   </footer>
 </body>

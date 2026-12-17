@@ -13,10 +13,12 @@ New spot, 4.9★ but only 12 reviews, no menu, prices or hours anywhere. This si
 ## What's real vs. guessed
 | Item | Source |
 |---|---|
-| Name, address, phone, 4.9★ / 12 Google reviews, no website | Google Maps (Dec 2026) |
-| Menu items and prices | **Placeholder**: typical pupusería menu, confirm |
-| Hours (closed Mon) | **Guess**: confirm |
-| Photos | **Illustrated slots** |
+| Name, address, phone, 4.9★ / 12 reviews, food truck on a gravel lot, no website | Google Maps (Dec 2026) |
+| Hours: Mon 9–5, Tue–Thu 9–9, Fri–Sat 9–10, Sun 9–4 | Google Maps |
+| Dishes (pupusas, street tacos, gorditas, aguachile, pozole, menudo, mojarra frita, torta de birria) | The shop's Google menu |
+| Pozole rojo daily Nov 2026–Feb 2027 (banner, set in `data/hours.json` notice) | Owner post on Google, Oct 31 2026 |
+| Prices in the order builder | **Sample**: menu shows none until the owner adds them |
+| Photos | Owner and customer photos on Google Maps |
 
 Look: Bagel Fat One + Albert Sans, Salvadoran blue / masa yellow / curtido green.
 
@@ -28,6 +30,6 @@ Look: Bagel Fat One + Albert Sans, Salvadoran blue / masa yellow / curtido green
 - Live open/closed status in Central Time from `data/hours.json`: the owner edits one file.
 
 ## Before going live
-- Replace illustrated photo slots with the business's own photos (Google Maps / Facebook / Instagram).
+- Photos are customer/owner shots from Google Maps: swap for the business's own before launch.
 - Confirm everything marked Guess / Confirm / Demo on the page.
 - Wire any form to a real endpoint and add its host to `connect-src` / `form-action`.
